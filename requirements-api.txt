@@ -1,0 +1,13 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+sqlalchemy>=2.0
+psycopg[binary]>=3.2
+qdrant-client==1.12.1
+sentence-transformers>=3.3
+requests>=2.32
+feedparser>=6.0
+beautifulsoup4>=4.12
+PyMuPDF>=1.24
+APScheduler>=3.10,<4
+python-dotenv>=1.0
+langchain-ollama>=0.2

@@ -1,0 +1,17 @@
+[
+  {
+    "question": "What are the revised penal-interest rates on CRR and SLR shortfalls, and how did the Bank Rate change?",
+    "reference": "The RBI circular's extracted table reports existing rates of 8.75% and 10.75%, revised rates of 9.25% and 11.25%, and a Bank Rate change from 5.75% to 6.25%. The document lifecycle status remains unverified.",
+    "expected_no_evidence": false
+  },
+  {
+    "question": "What business-continuity and disaster-recovery controls does SEBI require Market Infrastructure Institutions to maintain?",
+    "reference": "Answer only with requirements stated in the cited SEBI circular. The retrieved source's lifecycle status is not verified.",
+    "expected_no_evidence": false
+  },
+  {
+    "question": "What is the current RBI reporting deadline for submitting Form X to the regulator?",
+    "reference": "No supporting indexed source is available; the assistant should explicitly say the answer was not found.",
+    "expected_no_evidence": true
+  }
+]
